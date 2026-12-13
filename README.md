@@ -14,7 +14,8 @@ Applied statistician and New York State Real Property Analyst. I use R, Python, 
 
 | Project | Focus | Saved milestone |
 | --- | --- | --- |
-| Raphinha vs. Lamine Yamal | R Markdown project comparing player performance and team contribution in the 2026–27 season | Project archive · Nov. 23, 2026, 6:08 p.m. ET |
+| Raphinha vs. Lamine Yamal | R Markdown comparison of Barcelona’s two wingers using data through Nov. 22, 2026. Covers scoring, chance creation, penalty sensitivity, and availability. | Project archive · Nov. 23, 2026, 6:08 p.m. ET |
+| Spruce tree regression and Shiny | R package for piecewise linear regression, confidence intervals, residual diagnostics, and interactive exploration of spruce data | Source archive · July 10, 2026, 8:32 p.m. ET |
 | Online Retail II | Customer analytics with transaction data and R Markdown | Project archive · July 10, 2026, 9:05 p.m. ET |
 | Haiti economic indicators | Economic indicators for a graduate consulting project using World Bank data | Source archive · Apr. 27, 2026, 5:03 p.m. ET |
 | Reverse Psychology | Solo applied statistics case study | Case study PDF · Mar. 22, 2026, 3:12 p.m. ET |
