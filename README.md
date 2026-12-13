@@ -1,16 +1,30 @@
-## Hi there 👋
+# Jean-Raymond Occil Jr.
 
-<!--
-**jeanroccil/jeanroccil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied statistician and New York State Real Property Analyst. I use R, Python, SQL, and SPSS to build statistical models, validate data, and communicate findings. I earned my M.S. in Applied Statistics from the University of Oklahoma in May 2026.
 
-Here are some ideas to get you started:
+## Published projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What I built | GitHub activity |
+| --- | --- | --- |
+| [BayesGradAdmissions](https://github.com/jeanroccil/BayesGradAdmissions) | R package for Bayesian logistic regression with JAGS using graduate admissions data | July 20, 2026, 8:00 p.m. ET |
+| [Bird Morphology](https://github.com/jeanroccil/Exploring-Bird-Morphology-with-Multivariate-Statistical-Methods-in-R) | Multivariate analysis in R using normality tests, Mahalanobis distance, and principal component analysis | July 12, 2026, 1:13 p.m. ET |
+| [Cats vs. Dogs](https://github.com/jeanroccil/Project-II) | Binary image classifier using a convolutional neural network in Python | July 10, 2026, 8:46 p.m. ET |
+
+## Other project work
+
+| Project | Focus | Saved milestone |
+| --- | --- | --- |
+| Raphinha vs. Lamine Yamal | R Markdown project comparing player performance and team contribution in the 2026–27 season | Project archive · Nov. 23, 2026, 6:08 p.m. ET |
+| Online Retail II | Customer analytics with transaction data and R Markdown | Project archive · July 10, 2026, 9:05 p.m. ET |
+| Haiti economic indicators | Economic indicators for a graduate consulting project using World Bank data | Source archive · Apr. 27, 2026, 5:03 p.m. ET |
+| Reverse Psychology | Solo applied statistics case study | Case study PDF · Mar. 22, 2026, 3:12 p.m. ET |
+| Soccer scoring and expected goals | Regression analysis relating expected goals to observed goals across players | Messi data file · Mar. 9, 2026, 6:43 p.m. ET |
+
+### Graduate coursework · August 2024–May 2026
+
+- **Predictive modeling** — housing prices with linear regression, random forests, and XGBoost. Wine classification with linear discriminant analysis. Diabetes classification with support vector machines.
+- **Bayesian modeling** — Beta–Binomial and Gamma–Poisson models, Metropolis sampling, and hierarchical models in JAGS.
+- **Simulation and statistical computing** — an interactive airline overbooking simulator in R Shiny, maximum-likelihood estimation, and reusable R functions.
+- **Experimental and case study analysis** — Trust Game, Job Promotion Discrimination, Lost Mail, and Device to Reduce Engine Emissions.
+
+[LinkedIn](https://www.linkedin.com/in/jean-raymond-occil-jr-m-s-69671619a/)
